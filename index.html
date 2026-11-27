@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b16">
+<title>BIOVERSE | Biology Made Easy</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#071b16;color:#effff6;font-family:Arial,sans-serif;line-height:1.6}
+header{background:#102820;padding:16px;position:sticky;top:0;border-bottom:1px solid #285343}
+.logo{color:#54f0a1;font-size:25px;font-weight:bold;letter-spacing:3px}
+header p{margin:0;color:#b7ffda;font-size:12px}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+button{background:#16372c;color:white;border:1px solid #285343;padding:11px;border-radius:10px;cursor:pointer}
+button:hover{background:#54f0a1;color:#071b16}
+main{max-width:950px;margin:auto;padding:20px}
+section{display:none}
+section.active{display:block}
+.hero{padding:35px 0}
+.hero h1{font-size:42px;line-height:1.15}
+.green{color:#54f0a1}
+.card,.lesson{background:#102820;border:1px solid #285343;border-radius:15px;padding:18px;margin:14px 0}
+.card h3,.lesson h3{color:#54f0a1}
+.muted{color:#a8c8b8}
+input,select{width:100%;padding:13px;border-radius:9px;background:#091f18;color:white;border:1px solid #285343;margin:8px 0}
+a{color:#54f0a1}
+.callout{background:#16372c;padding:13px;border-left:4px solid #54f0a1;border-radius:8px;margin:12px 0}
+.tag{color:#b7ffda;font-size:12px}
+footer{text-align:center;padding:25px;color:#a8c8b8}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">BIOVERSE</div>
+<p>LEARN • EXPLORE • EXCEL</p>
+
+<nav>
+<button onclick="show('home')">Home</button>
+<button onclick="show('learn')">Learn</button>
+<button onclick="show('quiz')">Quiz</button>
+<button onclick="show('lab')">Virtual
